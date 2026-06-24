@@ -1,0 +1,6 @@
+// PROD flavor — được include bởi Debug-prod.xcconfig và Release-prod.xcconfig
+#include "Generated.xcconfig"
+
+PRODUCT_BUNDLE_IDENTIFIER = com.rwstudio.rwnews
+DISPLAY_NAME = RWnews
+FLUTTER_TARGET = lib/main_prod.dart

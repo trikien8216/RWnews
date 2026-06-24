@@ -1,0 +1,7 @@
+// DEV flavor — được include bởi Debug-dev.xcconfig và Release-dev.xcconfig
+#include "Generated.xcconfig"
+
+// App identifier riêng cho dev: cài song song với prod trên cùng thiết bị
+PRODUCT_BUNDLE_IDENTIFIER = com.rwstudio.rwnews.dev
+DISPLAY_NAME = RWnews Dev
+FLUTTER_TARGET = lib/main_dev.dart

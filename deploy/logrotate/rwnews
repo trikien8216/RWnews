@@ -1,0 +1,26 @@
+/var/log/rwnews/*.log {
+    daily
+    rotate 14
+    compress
+    delaycompress
+    missingok
+    notifempty
+    create 0640 rwnews rwnews
+    sharedscripts
+    postrotate
+        systemctl reload rwnews-api 2>/dev/null || true
+    endscript
+}
+
+/var/log/nginx/rwnews_*.log {
+    daily
+    rotate 14
+    compress
+    delaycompress
+    missingok
+    notifempty
+    sharedscripts
+    postrotate
+        nginx -s reopen
+    endscript
+}
